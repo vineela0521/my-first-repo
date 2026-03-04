@@ -1,0 +1,15 @@
+class student{
+    int age;
+    string name;
+    void read(){
+        system.out.println(" student is reading");
+    }
+    
+}
+public class main{
+    public static void main(string[] args){
+        student. s= new student();
+        s.int=19;
+        s.string= bindu;
+    }
+}
